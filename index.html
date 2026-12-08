@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#041F19">
+  <title>Royal Double Wedding Invitation | Jeena &amp; Muhammed Rameez · Muhammed Rashid &amp; Safa Fathima</title>
+  <meta name="description" content="With the blessings of Almighty Allah, Mr. Noushad T.P and Mrs. Sareena Noushad warmly invite you to the double wedding celebration on Sunday, 03 January 2027 at New Castle Auditorium, Kozhikode.">
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Royal Wedding Invitation — Jeena &amp; Muhammed Rameez | Muhammed Rashid &amp; Safa Fathima">
+  <meta property="og:description" content="Sunday, 03 January 2027 (25 Rajab 1448) · 12:00 PM · New Castle Auditorium, Kozhikode">
+  <meta property="og:image" content="assets/images/backgrounds/royal-emerald-backdrop.jpg">
+
+  <!-- Luxury Arabic & Serif Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="curtain-locked">
+
+  <!-- =========================================================
+       AMBIENT GOLD PARTICLES & LUXURY BACKGROUND CANVAS
+  ========================================================== -->
+  <div class="royal-backdrop" aria-hidden="true">
+    <div class="royal-backdrop__image"></div>
+    <div class="royal-backdrop__pattern"></div>
+    <div class="royal-backdrop__vignette"></div>
+    <canvas id="gold-particles" class="royal-particles"></canvas>
+  </div>
+
+  <!-- =========================================================
+       1. CINEMATIC ROYAL VELVET CURTAIN ENTRANCE
+  ========================================================== -->
+  <div id="curtain-overlay" class="curtain-overlay" role="dialog" aria-modal="true" aria-labelledby="curtain-title">
+    <!-- Top Ornamental Pelmet / Valance -->
+    <div class="curtain-pelmet" aria-hidden="true">
+      <div class="curtain-pelmet__swags"></div>
+      <div class="curtain-pelmet__trim"></div>
+    </div>
+
+    <!-- Left Velvet Curtain -->
+    <div class="curtain-panel curtain-panel--left" aria-hidden="true">
+      <div class="curtain-velvet"></div>
+      <div class="curtain-folds"></div>
+      <div class="curtain-islamic-weave"></div>
+      <div class="curtain-gold-border"></div>
+      <!-- Gold Rope & Tassel Tieback -->
+      <div class="curtain-tieback curtain-tieback--left">
+        <svg viewBox="0 0 120 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="tassel-svg">
+          <path d="M8 10 C32 76, 70 98, 108 106" stroke="url(#ropeGradL)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M8 10 C32 76, 70 98, 108 106" stroke="#FFF8EB" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 4"/>
+          <circle cx="88" cy="103" r="8" fill="url(#goldCapGradL)" stroke="#5A4218" stroke-width="1"/>
+          <path d="M82 110 L94 110 L98 164 L78 164 Z" fill="url(#tasselFringeL)"/>
+          <line x1="82" y1="115" x2="94" y2="115" stroke="#5A4218" stroke-width="1.5"/>
+          <defs>
+            <linearGradient id="ropeGradL" x1="8" y1="10" x2="108" y2="106" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#8C6B32"/>
+              <stop offset="50%" stop-color="#E8D6A3"/>
+              <stop offset="100%" stop-color="#C6A15B"/>
+            </linearGradient>
+            <radialGradient id="goldCapGradL" cx="0.35" cy="0.35" r="0.7">
+              <stop offset="0%" stop-color="#FFF8EB"/>
+              <stop offset="50%" stop-color="#C6A15B"/>
+              <stop offset="100%" stop-color="#7C5D24"/>
+            </radialGradient>
+            <linearGradient id="tasselFringeL" x1="88" y1="110" x2="88" y2="164" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E8D6A3"/>
+              <stop offset="60%" stop-color="#C6A15B"/>
+              <stop offset="100%" stop-color="#7A5B21"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Right Velvet Curtain -->
+    <div class="curtain-panel curtain-panel--right" aria-hidden="true">
+      <div class="curtain-velvet"></div>
+      <div class="curtain-folds"></div>
+      <div class="curtain-islamic-weave"></div>
+      <div class="curtain-gold-border"></div>
+      <!-- Gold Rope & Tassel Tieback -->
+      <div class="curtain-tieback curtain-tieback--right">
+        <svg viewBox="0 0 120 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="tassel-svg">
+          <path d="M112 10 C88 76, 50 98, 12 106" stroke="url(#ropeGradR)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M112 10 C88 76, 50 98, 12 106" stroke="#FFF8EB" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 4"/>
+          <circle cx="32" cy="103" r="8" fill="url(#goldCapGradR)" stroke="#5A4218" stroke-width="1"/>
+          <path d="M26 110 L38 110 L42 164 L22 164 Z" fill="url(#tasselFringeR)"/>
+          <line x1="26" y1="115" x2="38" y2="115" stroke="#5A4218" stroke-width="1.5"/>
+          <defs>
+            <linearGradient id="ropeGradR" x1="112" y1="10" x2="12" y2="106" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#8C6B32"/>
+              <stop offset="50%" stop-color="#E8D6A3"/>
+              <stop offset="100%" stop-color="#C6A15B"/>
+            </linearGradient>
+            <radialGradient id="goldCapGradR" cx="0.35" cy="0.35" r="0.7">
+              <stop offset="0%" stop-color="#FFF8EB"/>
+              <stop offset="50%" stop-color="#C6A15B"/>
+              <stop offset="100%" stop-color="#7C5D24"/>
+            </radialGradient>
+            <linearGradient id="tasselFringeR" x1="32" y1="110" x2="32" y2="164" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E8D6A3"/>
+              <stop offset="60%" stop-color="#C6A15B"/>
+              <stop offset="100%" stop-color="#7A5B21"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Center Royal Seal & Entrance Prompt -->
+    <div class="curtain-center">
+      <div class="curtain-crest">
+        <div class="curtain-crest__frame">
+          <span class="crest-corner crest-corner--tl" aria-hidden="true"></span>
+          <span class="crest-corner crest-corner--tr" aria-hidden="true"></span>
+          <span class="crest-corner crest-corner--bl" aria-hidden="true"></span>
+          <span class="crest-corner crest-corner--br" aria-hidden="true"></span>
+
+          <p class="curtain-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+          <p class="curtain-bismillah-trans">“In the name of Allah, the Most Gracious, the Most Merciful”</p>
+
+          <div class="curtain-ornament" aria-hidden="true">
+            <img src="assets/images/decorations/royal-divider.svg" alt="">
+          </div>
+
+          <p class="curtain-blessing">With the blessings of Allah</p>
+          <h1 id="curtain-title" class="curtain-headline">Two Beautiful Beginnings,<br>One Blessed Family</h1>
+          <p class="curtain-sub">Sunday, 03 January 2027 &nbsp;·&nbsp; 25 Rajab 1448</p>
+
+          <button id="open-invitation-btn" class="royal-open-btn" type="button">
+            <span class="royal-open-btn__shimmer" aria-hidden="true"></span>
+            <span class="royal-open-btn__label">TAP TO OPEN INVITATION</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING ARABIC BACKGROUND MUSIC PLAYER
+  ========================================================== -->
+  <audio id="wedding-audio" loop preload="auto">
+    <source src="assets/music/royal-arabic-wedding.wav" type="audio/wav">
+  </audio>
+
+  <button id="music-toggle-btn" class="music-fab is-hidden" type="button" aria-label="Play wedding music" aria-pressed="false" title="Toggle wedding music">
+    <span class="music-fab__ring" aria-hidden="true"></span>
+    <span class="music-fab__bars" aria-hidden="true">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </span>
+    <span class="music-fab__text" id="music-status-label">Music</span>
+  </button>
+
+  <!-- =========================================================
+       MAIN CONTINUOUS ROYAL SCROLLING INVITATION
+  ========================================================== -->
+  <main id="invitation-main" class="invitation-main">
+
+    <!-- 2. ISLAMIC INTRODUCTION (HERO) -->
+    <section id="islamic-intro" class="section hero-section" aria-label="Islamic Introduction">
+      <div class="container">
+        <div class="royal-arch-card reveal-item">
+          <div class="arch-border-inner">
+            <p class="hero-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+            <p class="hero-bismillah-sub">In the Name of Allah, the Most Gracious, the Most Merciful</p>
+
+            <div class="divider-wrap" aria-hidden="true">
+              <img src="assets/images/decorations/royal-divider.svg" alt="" class="divider-svg">
+            </div>
+
+            <blockquote class="quran-verse">
+              <p class="quran-verse__arabic" lang="ar" dir="rtl">
+                وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ
+              </p>
+              <p class="quran-verse__english">
+                “And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.”
+              </p>
+              <footer class="quran-verse__ref">— Surah Ar-Rum 30:21</footer>
+            </blockquote>
+
+            <div class="wedding-dua">
+              <p class="wedding-dua__arabic" lang="ar" dir="rtl">
+                بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+              </p>
+              <p class="wedding-dua__english">
+                “May Allah bless you both, shower His blessings upon you, and unite you both in goodness.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#parents-invitation" class="scroll-cue" aria-label="Scroll to Parents' Invitation">
+          <span class="scroll-cue__text">Scroll Gently</span>
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. PARENTS' INVITATION MESSAGE -->
+    <section id="parents-invitation" class="section parents-section">
+      <div class="container">
+        <div class="royal-panel reveal-item">
+          <span class="section-kicker">A Royal Family Invitation</span>
+          <h2 class="section-title">With Warmth &amp; Gratitude</h2>
+
+          <div class="divider-wrap" aria-hidden="true">
+            <img src="assets/images/decorations/royal-divider.svg" alt="" class="divider-svg">
+          </div>
+
+          <div class="parents-names">
+            <span class="parent-name">Mr. Noushad T.P</span>
+            <span class="parent-amp">&amp;</span>
+            <span class="parent-name">Mrs. Sareena Noushad</span>
+          </div>
+          <p class="parents-address">Baithul Arafa, C.N. Padanna, Kundungal</p>
+
+          <p class="invitation-letter">
+            With the boundless blessings of Almighty Allah, we joyfully invite you and your beloved family to grace with your presence and heartfelt prayers the sacred wedding ceremonies of our cherished children, <strong>Jeena</strong> and <strong>Muhammed Rashid</strong>, as they unite in marriage with their destined partners, <strong>Muhammed Rameez</strong> and <strong>Safa Fathima</strong>.
+          </p>
+          <p class="invitation-letter invitation-letter--sub">
+            Your gracious company on this joyous day will honour both families and fill our celebration with warmth, harmony, and barakah.
+          </p>
+
+          <div class="date-banner">
+            <span class="date-banner__gregorian">Sunday, 03 January 2027</span>
+            <span class="date-banner__sep" aria-hidden="true">◆</span>
+            <span class="date-banner__hijri">25 Rajab 1448</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FIRST COUPLE: JEENA & MUHAMMED RAMEEZ -->
+    <section id="couple-one" class="section couple-section couple-section--one">
+      <div class="container">
+        <div class="couple-card reveal-item">
+          <div class="couple-card__corner couple-card__corner--tl" aria-hidden="true"></div>
+          <div class="couple-card__corner couple-card__corner--tr" aria-hidden="true"></div>
+          <div class="couple-card__corner couple-card__corner--bl" aria-hidden="true"></div>
+          <div class="couple-card__corner couple-card__corner--br" aria-hidden="true"></div>
+
+          <span class="section-kicker">First Nikah Celebration</span>
+
+          <!-- Bespoke Royal Islamic Monogram Crest (No Photograph Needed) -->
+          <div class="royal-monogram" aria-hidden="true">
+            <svg viewBox="0 0 220 220" class="monogram-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="crestGold1" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E8D6A3"/>
+                  <stop offset="50%" stop-color="#C6A15B"/>
+                  <stop offset="100%" stop-color="#9A7634"/>
+                </linearGradient>
+              </defs>
+              <g fill="none" stroke="url(#crestGold1)">
+                <rect x="35" y="35" width="150" height="150" stroke-width="1.4"/>
+                <rect x="35" y="35" width="150" height="150" transform="rotate(45 110 110)" stroke-width="1.4"/>
+                <circle cx="110" cy="110" r="82" stroke-width="0.9" stroke-dasharray="4 4"/>
+                <circle cx="110" cy="110" r="64" stroke-width="1.3" fill="#041F19" fill-opacity="0.88"/>
+              </g>
+              <text x="110" y="102" text-anchor="middle" class="monogram-letters" fill="#FFF8EB">J &amp; R</text>
+              <text x="110" y="132" text-anchor="middle" class="monogram-arabic" fill="#E8D6A3" lang="ar">بارك الله لكما</text>
+            </svg>
+          </div>
+
+          <div class="couple-names">
+            <h2 class="couple-name">Jeena</h2>
+            <span class="couple-ampersand" aria-hidden="true">&amp;</span>
+            <h2 class="couple-name">Muhammed Rameez</h2>
+          </div>
+
+          <div class="divider-wrap" aria-hidden="true">
+            <img src="assets/images/decorations/royal-divider.svg" alt="" class="divider-svg">
+          </div>
+
+          <div class="couple-lineage">
+            <div class="lineage-block">
+              <span class="lineage-label">The Bride</span>
+              <p class="lineage-text"><strong>Jeena</strong><br>D/o Mr. Noushad T.P &amp; Mrs. Sareena Noushad</p>
+              <p class="lineage-address">Baithul Arafa, C.N. Padanna, Kundungal</p>
+            </div>
+            <div class="lineage-divider" aria-hidden="true"></div>
+            <div class="lineage-block">
+              <span class="lineage-label">The Groom</span>
+              <p class="lineage-text"><strong>Muhammed Rameez</strong><br>S/o Abdul Razak P</p>
+              <p class="lineage-address">Noor Mahal, Chungam, Feroke</p>
+            </div>
+          </div>
+
+          <div class="couple-meta-pill">
+            <span>Sunday, 03 January 2027</span>
+            <span class="pill-dot" aria-hidden="true">·</span>
+            <span>25 Rajab 1448</span>
+            <span class="pill-dot" aria-hidden="true">·</span>
+            <span>12:00 PM Onwards</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECOND COUPLE: MUHAMMED RASHID & SAFA FATHIMA -->
+    <section id="couple-two" class="section couple-section couple-section--two">
+      <div class="container">
+        <div class="couple-card reveal-item">
+          <div class="couple-card__corner couple-card__corner--tl" aria-hidden="true"></div>
+          <div class="couple-card__corner couple-card__corner--tr" aria-hidden="true"></div>
+          <div class="couple-card__corner couple-card__corner--bl" aria-hidden="true"></div>
+          <div class="couple-card__corner couple-card__corner--br" aria-hidden="true"></div>
+
+          <span class="section-kicker">Second Nikah Celebration</span>
+
+          <!-- Bespoke Royal Islamic Monogram Crest (No Photograph Needed) -->
+          <div class="royal-monogram" aria-hidden="true">
+            <svg viewBox="0 0 220 220" class="monogram-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="crestGold2" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E8D6A3"/>
+                  <stop offset="50%" stop-color="#C6A15B"/>
+                  <stop offset="100%" stop-color="#9A7634"/>
+                </linearGradient>
+              </defs>
+              <g fill="none" stroke="url(#crestGold2)">
+                <rect x="35" y="35" width="150" height="150" stroke-width="1.4"/>
+                <rect x="35" y="35" width="150" height="150" transform="rotate(45 110 110)" stroke-width="1.4"/>
+                <circle cx="110" cy="110" r="82" stroke-width="0.9" stroke-dasharray="4 4"/>
+                <circle cx="110" cy="110" r="64" stroke-width="1.3" fill="#041F19" fill-opacity="0.88"/>
+              </g>
+              <text x="110" y="102" text-anchor="middle" class="monogram-letters" fill="#FFF8EB">R &amp; S</text>
+              <text x="110" y="132" text-anchor="middle" class="monogram-arabic" fill="#E8D6A3" lang="ar">بارك الله لكما</text>
+            </svg>
+          </div>
+
+          <div class="couple-names">
+            <h2 class="couple-name">Muhammed Rashid</h2>
+            <span class="couple-ampersand" aria-hidden="true">&amp;</span>
+            <h2 class="couple-name">Safa Fathima</h2>
+          </div>
+
+          <div class="divider-wrap" aria-hidden="true">
+            <img src="assets/images/decorations/royal-divider.svg" alt="" class="divider-svg">
+          </div>
+
+          <div class="couple-lineage">
+            <div class="lineage-block">
+              <span class="lineage-label">The Groom</span>
+              <p class="lineage-text"><strong>Muhammed Rashid</strong><br>S/o Mr. Noushad T.P &amp; Mrs. Sareena Noushad</p>
+              <p class="lineage-address">Baithul Arafa, C.N. Padanna, Kundungal</p>
+            </div>
+            <div class="lineage-divider" aria-hidden="true"></div>
+            <div class="lineage-block">
+              <span class="lineage-label">The Bride</span>
+              <p class="lineage-text"><strong>Safa Fathima</strong><br>D/o Shafi T.V</p>
+              <p class="lineage-address">Bismi House, Paniker Road, Kunnumal</p>
+            </div>
+          </div>
+
+          <div class="couple-meta-pill">
+            <span>Sunday, 03 January 2027</span>
+            <span class="pill-dot" aria-hidden="true">·</span>
+            <span>25 Rajab 1448</span>
+            <span class="pill-dot" aria-hidden="true">·</span>
+            <span>12:00 PM Onwards</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SHARED WEDDING COUNTDOWN -->
+    <section id="countdown" class="section countdown-section">
+      <div class="container">
+        <div class="royal-panel reveal-item">
+          <span class="section-kicker">Counting the Blessed Moments</span>
+          <h2 class="section-title">Until the Wedding Day</h2>
+          <p class="section-subtitle">Sunday, 03 January 2027 &nbsp;·&nbsp; 25 Rajab 1448 &nbsp;·&nbsp; 12:00 PM</p>
+
+          <div class="divider-wrap" aria-hidden="true">
+            <img src="assets/images/decorations/royal-divider.svg" alt="" class="divider-svg">
+          </div>
+
+          <div id="countdown-grid" class="countdown-grid" role="timer" aria-live="polite">
+            <div class="countdown-box">
+              <span id="cd-days" class="countdown-value">00</span>
+              <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-hours" class="countdown-value">00</span>
+              <span class="countdown-label">Hours</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-minutes" class="countdown-value">00</span>
+              <span class="countdown-label">Minutes</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-seconds" class="countdown-value">00</span>
+              <span class="countdown-label">Seconds</span>
+            </div>
+          </div>
+
+          <p id="countdown-complete" class="countdown-complete" hidden>
+            Alhamdulillah, a beautiful new beginning.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SEPARATE WEDDING SCHEDULE FOR BOTH COUPLES -->
+    <section id="schedule" class="section schedule-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker">Ceremony Itinerary</span>
+          <h2 class="section-title">Wedding Schedule</h2>
+          <div class="divider-wrap" aria-hidden="true">
+            <img src="assets/images/decorations/royal-divider.svg" alt="" class="divider-svg">
+          </div>
+        </div>
+
+        <div class="schedule-grid">
+          <!-- Couple 1 Schedule Card -->
+          <article class="schedule-card reveal-item">
+            <div class="schedule-card__badge">Wedding Ceremony</div>
+            <h3 class="schedule-card__couple">Jeena &amp; Muhammed Rameez</h3>
+            <ul class="schedule-details">
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Date</span>
+                  <span class="detail-value">Sunday, 03 January 2027 <small>(25 Rajab 1448)</small></span>
+                </div>
+              </li>
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Ceremony Time</span>
+                  <span class="detail-value">Starting at 12:00 PM <small>(12:00 PM – 3:00 PM)</small></span>
+                </div>
+              </li>
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Venue</span>
+                  <span class="detail-value">New Castle Auditorium, Kozhikode</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Couple 2 Schedule Card -->
+          <article class="schedule-card reveal-item">
+            <div class="schedule-card__badge">Wedding Ceremony</div>
+            <h3 class="schedule-card__couple">Muhammed Rashid &amp; Safa Fathima</h3>
+            <ul class="schedule-details">
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Date</span>
+                  <span class="detail-value">Sunday, 03 January 2027 <small>(25 Rajab 1448)</small></span>
+                </div>
+              </li>
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Ceremony Time</span>
+                  <span class="detail-value">Starting at 12:00 PM <small>(12:00 PM – 3:00 PM)</small></span>
+                </div>
+              </li>
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+                </span>
+                <div>
+                  <span class="detail-label">Venue</span>
+                  <span class="detail-value">New Castle Auditorium, Kozhikode</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+<!-- 8. WEDDING VENUE & GOOGLE MAPS -->
+<section id="venue" class="section venue-section">
+  <div class="container">
+    <div class="royal-panel venue-card reveal-item">
+
+      <div class="venue-pin" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="22"
+            stroke="#C6A15B" stroke-width="1.2"
+            stroke-dasharray="3 3"/>
+          <path d="M24 37s-9-8.5-9-16a9 9 0 1 1 18 0c0 7.5-9 16-9 16z"
+            fill="#063B2E" stroke="#E8D6A3"
+            stroke-width="1.6"/>
+          <circle cx="24" cy="21" r="3.4"
+            fill="#E8D6A3"/>
+        </svg>
+      </div>
+
+      <span class="section-kicker">The Venue</span>
+
+      <h2 class="section-title">
+        New Castle Auditorium
+      </h2>
+
+      <div class="divider-wrap" aria-hidden="true">
+        <img
+          src="assets/images/decorations/royal-divider.svg"
+          alt=""
+          class="divider-svg">
+      </div>
+
+      <address class="venue-address">
+        Mananthalapalam, Francis Road, Thekepuram,<br>
+        Kuttichira, Kozhikode, Kerala, India.
+      </address>
+
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=New+Castle+Auditorium+Kozhikode+Kerala"
+        class="royal-directions-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Search New Castle Auditorium on Google Maps"
+        style="display: flex; justify-content: center; align-items: center; margin: 20px auto 0; width: fit-content;">
+
+        <svg viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true">
+          <path d="M12 2L19 21l-7-4-7 4 7-19z"/>
+        </svg>
+
+        <span>GET DIRECTIONS</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+    <!-- 9. FINAL ISLAMIC BLESSING & INVITATION CLOSING -->
+    <footer id="closing-footer" class="section closing-footer">
+      <div class="container">
+        <div class="closing-card reveal-item">
+          <p class="closing-arabic" lang="ar" dir="rtl">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ</p>
+          <p class="closing-blessing">
+            “Our Lord, grant us from among our spouses and offspring comfort to our eyes.”
+          </p>
+          <p class="closing-note">
+            Your presence and sincere du‘as are the greatest gift we could ask for as our children begin their new lives together.
+          </p>
+
+          <div class="divider-wrap" aria-hidden="true">
+            <img src="assets/images/decorations/royal-divider.svg" alt="" class="divider-svg">
+          </div>
+
+          <p class="closing-families">
+            Mr. Noushad T.P &amp; Mrs. Sareena Noushad<br>
+            <span>Baithul Arafa, C.N. Padanna, Kundungal</span>
+          </p>
+
+          <p class="closing-credit">
+  With love and best wishes from their brother:
+  <strong>Muhammed Anas T.P.</strong>
+</p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="js/curtain.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

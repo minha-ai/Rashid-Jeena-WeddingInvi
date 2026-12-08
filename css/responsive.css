@@ -1,0 +1,114 @@
+/* ==========================================================================
+   RESPONSIVE REFINEMENTS (MOBILE-FIRST WHATSAPP EXPERIENCE -> DESKTOP)
+========================================================================== */
+
+@media (max-width: 860px) {
+  .schedule-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .couple-lineage {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .lineage-divider {
+    width: 110px;
+    height: 1px;
+    margin: 0 auto;
+    background: linear-gradient(90deg, transparent, var(--gold-antique), transparent);
+  }
+}
+
+@media (max-width: 600px) {
+  .curtain-pelmet {
+    height: 40px;
+  }
+
+  .curtain-tieback {
+    width: 78px;
+    height: 120px;
+    top: 56%;
+  }
+
+  .curtain-center {
+    width: 94vw;
+    padding: 8px;
+  }
+
+  .curtain-crest {
+    padding: 8px;
+  }
+
+  .curtain-crest__frame {
+    padding: 26px 16px 24px;
+  }
+
+  .curtain-bismillah-trans {
+    font-size: 0.88rem;
+  }
+
+  .royal-open-btn {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 0.76rem;
+    letter-spacing: 0.14em;
+  }
+
+  .royal-arch-card {
+    border-radius: 150px 150px 8px 8px;
+    padding: 10px;
+  }
+
+  .arch-border-inner {
+    border-radius: 140px 140px 6px 6px;
+    padding: 46px 18px 34px;
+  }
+
+  .royal-monogram {
+    width: 142px;
+    height: 142px;
+  }
+
+  .countdown-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .countdown-box {
+    padding: 18px 10px;
+  }
+
+  .schedule-card {
+    padding: 28px 20px 26px;
+  }
+
+  .royal-directions-btn {
+    width: 100%;
+    padding: 14px 20px;
+  }
+
+  .music-fab {
+    padding: 9px 14px;
+    font-size: 0.7rem;
+    right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+  }
+
+  .couple-meta-pill {
+    font-size: 0.72rem;
+    padding: 9px 14px;
+    letter-spacing: 0.06em;
+  }
+}
+
+@media (max-width: 380px) {
+  .curtain-headline {
+    font-size: 1.2rem;
+  }
+
+  .couple-name {
+    font-size: 1.65rem;
+  }
+}
